@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="inf04_2025_Czerwiec.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            BackgroundColor="Cornsilk"
+            Spacing="25">
+            
+            <HorizontalStackLayout
+                x:Name="displayBox"
+                MinimumHeightRequest="300"
+                HorizontalOptions="FillAndExpand"
+                Margin="90"
+                >
+            </HorizontalStackLayout>
+            
+            <Label
+                Text="Dobierz kolor suwakiem i zapisz przyciskiem"
+                TextColor="Black"
+                />
+            
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Label
+                        Grid.Row="0" Grid.Column="0"
+                        Text="R"
+                        TextColor="Black"
+                        />
+                    <Slider
+                        Grid.Row="0" Grid.Column="1"
+                        x:Name="sliderR"
+                        Minimum="0"
+                        Maximum="255"
+                        Value="255"
+                        ValueChanged="handleColorChange"
+                        ClassId="R"
+                        />
+                    <Label
+                        Grid.Row="0" Grid.Column="2"
+                        x:Name="displayR"
+                        Text="255"
+                        TextColor="Black"
+                        HorizontalOptions="End"
+                        />
+
+                <Label
+                        Grid.Row="1" Grid.Column="0"
+                        Text="G"
+                        TextColor="Black"
+                        />
+                <Slider
+                        Grid.Row="1" Grid.Column="1"
+                        x:Name="sliderG"
+                        Minimum="0"
+                        Maximum="255"
+                        Value="255"
+                        ClassId="G"
+                    ValueChanged="handleColorChange"
+                        />
+                    <Label
+                        Grid.Row="1" Grid.Column="2"
+                        x:Name="displayG"
+                        Text="255"
+                        TextColor="Black"
+                        HorizontalOptions="End"
+                        />
+                    
+                    <Label
+                        
+                        Grid.Row="2" Grid.Column="0"
+                        Text="B"
+                        TextColor="Black"
+                        />
+                    <Slider
+                        Grid.Row="2" Grid.Column="1"
+                        x:Name="sliderB"
+                        Minimum="0"
+                        Maximum="255"
+                        Value="255"
+                        ValueChanged="handleColorChange"
+                        ClassId="B"
+                        />
+                    <Label
+                        Grid.Row="2" Grid.Column="2"
+                        x:Name="displayB"
+                        Text="255"
+                        TextColor="Black"
+                        HorizontalOptions="End"
+                        />
+                </Grid>
+                <Button
+                    x:Name="downloadButton"
+                    Text="Pobierz" 
+                    Clicked="downloadButtonClicked"
+                    BackgroundColor="Peru"
+               />
+                <Label
+                    x:Name="displayCode"
+                    Text="aaaaaaaaaaa"
+                    Margin="50"
+                    TextColor="Black"
+                    HorizontalOptions="CenterAndExpand"
+                    BackgroundColor="white"
+                    Padding="20"
+                    />
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
